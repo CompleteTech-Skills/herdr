@@ -1,3 +1,5 @@
+![Royal blue hexagon outline holding three rounded square blocks side by side, the taller middle block containing one gold circle](docs/images/banner.png)
+
 # herdr
 
 

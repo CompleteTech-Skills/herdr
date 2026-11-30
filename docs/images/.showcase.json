@@ -1,0 +1,73 @@
+{
+ "config_sha256": "06c33ba1e49aafdf8cd56813a9b1ac3c193bba6dc7d026f9adc9e6a12b142214",
+ "fingerprint": "5dd9644bba4daeef2222d3596dc5e1373c8e0612e23eecf6282636d2c35ff769",
+ "inputs": {
+  "description": "the runtime your coding agents live on",
+  "icon_sha256": "4f4a0066eaf19ba0bd26e13a7e4bc86d4993828638d35403175170feb2c6741b",
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "override_sha256": null,
+  "owner": "CompleteTech-Skills",
+  "repo": "herdr",
+  "topics": [
+   "agents",
+   "coding-agents",
+   "rust",
+   "terminal"
+  ],
+  "type": "fork",
+  "visibility": "public"
+ },
+ "outputs": {
+  "banner.png": {
+   "bytes": 127206,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      72.2,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Rust"
+    },
+    {
+     "box": [
+      604.2,
+      243.0,
+      109.3,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Runtime"
+    },
+    {
+     "box": [
+      725.5,
+      243.0,
+      167.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Coding agents"
+    }
+   ],
+   "fingerprint": "5dd9644bba4daeef2222d3596dc5e1373c8e0612e23eecf6282636d2c35ff769",
+   "icon_source": "cli",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1369489871,
+   "scale": 2,
+   "sha256": "581e6f7d03142dfbe00e8e15dd62bbbbadec0c838bf256d91d8c4333568fcb6d"
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
